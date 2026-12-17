@@ -18,7 +18,7 @@
 018|MOOD|Everything frozen in pale light, a tiny brilliant white point of light above the downtown city skyline|
 019|DIAGRAM|A giant stopwatch floating above the frozen downtown street, its hand has barely moved, label|LESS THAN 1 SECOND
 020|SYMBOL|A small glowing ball of white-hot plasma appearing just above the downtown rooftops, people below frozen mid-step|
-021|DIAGRAM|In the sky over the city: the glowing plasma ball next to the sun, a big red greater-than sign between them|
+021|DIAGRAM|A tiny ball of plasma above downtown glowing brighter and hotter than the real sun beside it in the sky, people below shielding their eyes|
 022|SCENE|A huge orange fireball swallowing the downtown city skyline|
 023|DIAGRAM|The fireball covering downtown, a red arrow drawn across its width, label|2 KM WIDE
 024|MOOD|Empty orange-glowing street with a single pair of empty shoes left on the ground|
@@ -30,7 +30,7 @@
 030|MOOD|The whole frame washed in blinding white-yellow light, only a faint skyline silhouette visible|
 031|SCENE|The modern man turned toward a bright flash, covering his eyes with both hands|
 032|TEXT CARD|Navy card, small eye icon|BLINDED FOR HOURS
-033|DIAGRAM|Orange heat waves radiating outward from the center of the city map|
+033|DIAGRAM|A wave of searing heat rolling outward over the city, rooftops and trees starting to smoke|
 034|DIAGRAM|The city map with a big orange ring around ground zero, label|13 KM
 035|SCENE|A neighbourhood where trees, cars and shop awnings start to smoulder with small flames|
 036|DIAGRAM|The city map with a huge shaded orange circle, label|500 SQ KM
@@ -78,83 +78,83 @@
 078|SYMBOL|Sharp glass shards bursting into a living room from a broken window, the mushroom cloud visible outside|
 079|TEXT CARD|Navy card, small calendar icon|PHASE 3
 080|SCENE|An ambulance and a fire truck arriving at an ordinary disaster, rescuers jumping out|
-081|MOOD|Navy background with a small ambulance and a big red X over it|
+081|MOOD|Under a dark navy sky, a lone ambulance stopped helplessly in front of an endless field of fire and rubble|
 082|DIAGRAM|A ruined city hit by everything at once: an earthquake crack, a hurricane, a wildfire and a flood|
 083|DIAGRAM|A street full of injured stick figures with bandages sitting among the rubble, label|MAYBE MILLIONS
 084|DIAGRAM|Injured survivors sitting among the rubble with bandaged heads, arms in slings and scorched clothes, helping each other|
 085|REUSE 084 + slow zoom in on the burn icon|
-086|MOOD|A lone hourglass running out on a dark grey background|
+086|MOOD|A broken clock tower over a quiet grey ruined street as the hours pass, still figures lying under blankets in the rubble|
 087|SCENE|A stick figure trapped under a collapsed concrete slab, one arm waving for help|
-088|SCENE|A dazed stick figure covering its eyes and ears, little stars circling its head|
+088|SCENE|A dazed survivor stumbling through the dusty ruins, eyes squeezed shut and hands pressed over the ears|
 089|SCENE|A street blocked by mountains of rubble, a small stick figure stuck in front of it|
-090|MOOD|Navy background, a small huddled stick figure with question marks around it|
+090|MOOD|Dark navy ruins at dusk, a terrified survivor huddled against a broken wall, staring around in confusion|
 091|REUSE 090 + slow zoom in on the figure|
 092|SYMBOL|A collapsed hospital with a big H sign in the ruined city|
 093|SCENE|A doctor and a nurse stick figure, bandaged and injured, sitting in rubble|
 094|REUSE 093 + slow zoom out|
 095|SCENE|People sheltering in a subway tunnel, safe, looking up as dust falls from the ceiling|
-096|SCENE|A lone unhurt survivor standing among the ruins, relieved but wary|
+096|SCENE|A lone unhurt survivor climbing out of a subway entrance into the ruins, relieved but wary|
 097|DIAGRAM|Dark heavy clouds gathering over the ruined city as the wind turns|
 098|REUSE 097 + slow zoom in on the rain cloud|
-099|SCENE|Black rain falling over the ruined city|
-100|SCENE|Greenish radioactive ash settling over streets, cars and people, a small radiation symbol in the sky|
+099|SCENE|Black rain pouring down over the ruined city, a survivor looking up at the dark sky|
+100|SCENE|Greenish radioactive ash falling like snow over ruined streets, wrecked cars and people, coating everything|
 101|MOOD|A toxic green haze hanging over an empty street|
-102|SYMBOL|The radiation symbol glowing in the green haze over the ruined city|
+102|SYMBOL|The faint shape of the radiation symbol hidden in the green haze over the ruined city, like an invisible threat looming over the survivors|
 103|DIAGRAM|A survivor in the ruins coughing, breathing in glowing green dust that hangs in the air|
-104|SCENE|Survivors coughing, holding cloths over their mouths|
+104|SCENE|A group of survivors in the green-tinted ruins coughing, holding cloths over their mouths|
 105|DIAGRAM|A survivor in the ruins holding a radiation meter, the needle deep in the red zone, label|HIGHEST DOSE
-106|MOOD|Navy, an empty road with no vehicles, a lone figure waiting|
-107|DIAGRAM|A survivor sitting alone on rubble as the sun sets and rises again over the ruins, days passing|
+106|MOOD|Under a dark navy sky, an empty road leading out of the ruins with no vehicles coming, a lone survivor sitting beside it waiting|
+107|DIAGRAM|A survivor sitting alone on rubble as the sun sets over the ruins, waiting, days passing with no one coming|
 108|DIAGRAM|A dead city at dusk: fallen power lines across the road, a burst water main flooding the street, cracked asphalt|
-109|SCENE|Twisted railway tracks next to a road blocked by rubble|
-110|SCENE|An airport runway covered in rubble, a tipped-over plane|
+109|SCENE|Twisted railway tracks bent into the air next to a road completely blocked by rubble|
+110|SCENE|An airport runway covered in rubble, a tipped-over plane, the smoking city behind it|
 111|DIAGRAM|A pitch-dark ruined street with no lights anywhere, a survivor holding up a phone with no signal next to an empty smashed shop|
 112|REUSE 111 + slow zoom in on the shop|
-113|SCENE|Rescue trucks stuck at the edge of a huge rubble wall far outside the city|
-114|DIAGRAM|A rescue truck stopped at the edge of the ruined city, in front of a zone marked with the radiation symbol and a red warning sign|
+113|SCENE|A line of rescue trucks stuck at the edge of a huge wall of rubble outside the city, rescuers unable to get through|
+114|DIAGRAM|A rescue truck stopped at the edge of the ruined city in front of a glowing green contaminated zone marked with the radiation symbol, rescuers hesitating|
 115|TEXT CARD|Navy card, small lone figure icon|YOU'RE ON YOUR OWN
-116|MOOD|Navy, the modern man standing alone among the ruins|
-117|SCENE|Dusty survivors climbing out of the rubble|
-118|SCENE|A line of survivors walking away carrying bundles, greenish dust on their clothes|
+116|MOOD|Under a dark navy sky, the modern man standing alone among endless ruins, small and helpless|
+117|SCENE|Dusty survivors slowly climbing out of the rubble, one by one|
+118|SCENE|A long line of survivors walking out of the ruined city on foot carrying small bundles, greenish dust on their clothes|
 119|REUSE 118 + slow pan along the line|
 120|SCENE|Close-up of a survivor with a bandaged head and a blank, shocked stare|
 121|DIAGRAM|Exhausted survivors gathered around a broken water tap holding out empty cups, an injured person lying on a stretcher|
-122|MOOD|Smoke slowly clearing over grey ruins|
-123|DIAGRAM|Grey ash settling over the quiet smoking ruins, a long road leading out of the city|
-124|SCENE|A small hospital in a neighbouring town with a huge line of patients outside|
-125|DIAGRAM|A crowded hospital hallway: one bed and an enormous line of patients waiting|
+122|MOOD|Smoke slowly clearing over the grey ruins of the city, the last fires dying out|
+123|DIAGRAM|Grey ash settling over the quiet ruins, a long road leading out of the city toward a distant neighbouring town|
+124|SCENE|A small hospital in a neighbouring town with a huge line of injured patients stretching down the street outside|
+125|DIAGRAM|A packed hospital hallway: one bed, an overwhelmed nurse and an enormous crowd of injured patients waiting|
 126|REUSE 124 + slow pan along the line of patients|
 127|DIAGRAM|The same scarred street shown through the seasons, survivors walking slowly with hollow eyes|
-128|SYMBOL|A survivor lying in a hospital bed, a big blood drop with abnormal cells floating beside them, label|LEUKAEMIA
+128|SYMBOL|Months later, a frail survivor in a hospital bed, a sad doctor holding up a blood test chart, label on the chart|LEUKAEMIA
 129|SCENE|A politician at a podium hiding a document marked with the radiation symbol, finger to lips|
-130|DIAGRAM|A lone aid tent in the ruins with a big red X over it|
-131|MOOD|Navy, a small first-aid kit alone against a vast ruined horizon|
+130|DIAGRAM|A single small aid tent in the vast ruins, a few volunteers completely overwhelmed by the endless crowd of injured|
+131|MOOD|Under a navy sky, a lone rescuer holding a tiny first-aid kit at the edge of the endless ruins, not knowing where to start|
 132|REUSE 131 + slow zoom out|
-133|DIAGRAM|The city skyline with a hurricane, a wildfire, an earthquake crack and a nuclear plant cooling tower lined up above it|
-134|DIAGRAM|All four disasters merging into the mushroom cloud over the city|
+133|DIAGRAM|Four small city scenes side by side: one hit by a hurricane, one by a wildfire, one by an earthquake, one by a leaking nuclear power plant|
+134|DIAGRAM|Hurricane winds, wildfire, earthquake cracks and radiation all hitting one city at once beneath the mushroom cloud|
 135|TEXT CARD|Navy card, small globe icon|NO COUNTRY IS READY
 136|DIAGRAM|People in a city street watching a big screen showing two leaders arguing, worried faces|
-137|SCENE|Two leaders at podiums angrily pointing at each other|
-138|SCENE|Two leaders each holding up the warhead toward the other|
+137|SCENE|Two world leaders at podiums angrily pointing at each other, shouting, in front of their flags without symbols|
+138|SCENE|Two leaders on opposite sides of a map, each threateningly holding up the warhead toward the other|
 139|DIAGRAM|A huge clock on a city tower with its hands just before midnight, people below looking up|
 140|DIAGRAM|People in a busy modern city glancing nervously up at the sky|
-141|SCENE|A politician hugging the warhead, smiling, with a green tick above|
-142|SCENE|The same politician pointing angrily at another country's warhead with a red X above it|
-143|DIAGRAM|Two warheads pointing at each other, balanced on a seesaw above the city|
+141|SCENE|A smiling politician on a TV screen proudly hugging the warhead, citizens watching in their living room|
+142|SCENE|The same politician now pointing angrily across a border at another country holding its own warhead, red danger lines around it|
+143|DIAGRAM|Two warheads pointing at each other, balanced on a wobbly seesaw above the city, people below holding their breath|
 144|SCENE|The modern man looking up worried at warheads dangling over his head on thin threads|
-145|SCENE|A small group of suited figures gathered around a big red button|
-146|SYMBOL|A big red button in a dark control room with a finger slipping onto it|
-147|DIAGRAM|A speech bubble full of garbled squiggles in a control room, an arrow, then a missile launching|
-148|MOOD|The Earth seen from space at night, dark, with a faint orange glow|
+145|SCENE|In a dark bunker, a small group of suited figures with shifty eyes gathered around a big red button|
+146|SYMBOL|A big red button in a dark control room, a clumsy hand slipping toward it by accident|
+147|DIAGRAM|A nervous radar operator staring at a glitching screen full of false warning blips, red alarm lights flashing, a missile launching outside the window|
+148|MOOD|The Earth seen from space at night, with several orange flashes blooming across its cities|
 149|REUSE 002 + slow zoom in on the game screen|
-150|DIAGRAM|Split image: left a cartoon explosion on a TV screen with a green tick, right a real ruined city with a red X|
-151|SCENE|Workers dismantling warheads with wrenches and dropping the parts into a recycling bin|
+150|DIAGRAM|Split image: left, a fun cartoon explosion on a TV screen in a cozy living room; right, a real ruined city full of smoke and grieving survivors|
+151|SCENE|Workers taking warheads apart with wrenches and dropping the pieces into a big scrap bin, a peaceful sky blue city behind them|
 152|TEXT CARD|Navy card, small globe icon|2017
-153|DIAGRAM|A big globe in a city square with two thirds of it shaded, label|2/3 OF COUNTRIES
-154|SCENE|A big crowd of people holding up blank signs in support|
-155|SCENE|Humanitarian volunteers in white vests with first-aid bags standing together|
-156|DIAGRAM|A treaty document held up in a big hall with many hands raised to vote, a crossed-out warhead on it|
-157|DIAGRAM|Two stick figures on a city street, one holding the warhead and one empty-handed, the warhead circled in red|
+153|DIAGRAM|A big globe in a city square with two thirds of its countries lit up in green, people gathered around it, label|2/3 OF COUNTRIES
+154|SCENE|A big hopeful crowd filling a city street, holding up blank signs and banners in support, sky blue day|
+155|SCENE|Humanitarian aid volunteers in plain white vests with first-aid bags standing together in front of a city, determined|
+156|DIAGRAM|A large assembly hall full of delegates raising their hands to vote, a treaty document with a crossed-out warhead held up at the front|
+157|DIAGRAM|Two neighbouring cities side by side, one with the warhead and one without, both under the same dark shadow of danger|
 158|SYMBOL|The warhead looming large over the peaceful city skyline, a thick red circle around it|
-159|MOOD|Navy, a small Earth globe with the shadow of the warhead looming over it|
-160|SCENE|A diverse crowd of stick figures holding hands around the Earth, hopeful|
+159|MOOD|Against a navy sky, the whole Earth with tiny people and cities on it, the dark shadow of the warhead looming over all of them|
+160|SCENE|A diverse crowd of stick figures holding hands in a ring around the Earth under a hopeful sky blue light|
