@@ -5,7 +5,10 @@ No competitor style images were attached, so none were used.
 
 Drawing style: hand-drawn cartoon explainer. Thick, slightly wobbly black marker outlines, flat colors, no gradients.
 Stick figures with large round heads, black dot eyes, small mouths, thin black stick limbs with round hands/feet.
-Backgrounds: a simple flat scene OR plain off-white paper for symbols/diagrams. Text cards on flat navy.
+Backgrounds: almost always the city itself: streets, skyline, ruins, people. No plain white backgrounds;
+symbols and diagrams are drawn into the city scene (over the skyline, in the ruins, on the city map).
+The city starts sky blue and busy, then turns orange, grey and green as it is destroyed, so the viewer
+feels the loss. Text cards stay on flat navy.
 Injuries and deaths are shown indirectly (empty shoes, dotted outlines, silhouettes, bandages): no gore.
 
 Palette (color = meaning):

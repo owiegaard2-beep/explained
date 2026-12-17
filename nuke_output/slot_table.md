@@ -4,31 +4,31 @@
 |---|---|---|---|---|---|
 | 001 | 0:00–0:03 | Blowing up cities in videos can be | SCENE | The modern man on a sofa eating popcorn, grinning at a cartoon explosion on his TV | — |
 | 002 | 0:03–0:06 | strangely entertaining. There's a raw thrill in | SCENE | The modern man playing a video game, a cartoon city exploding on the screen, excited fists in the air | — |
-| 003 | 0:06–0:09 | watching things explode, and a grim fascination | SYMBOL | A big cartoon explosion burst with flying debris | — |
-| 004 | 0:09–0:12 | with fireballs, shockwaves and radiation. | DIAGRAM | Three icons in a row: an orange fireball, grey shockwave rings, the radiation symbol, labels under each | "FIREBALL · SHOCKWAVE · RADIATION" |
-| 005 | 0:12–0:15 | And while those videos help put our destructive power in perspective, | DIAGRAM | Size comparison: a tiny firecracker, a bomb, then a giant mushroom cloud towering over both | — |
+| 003 | 0:06–0:09 | watching things explode, and a grim fascination | SYMBOL | A big cartoon explosion bursting over a toy-like city on a TV screen in a dim living room | — |
+| 004 | 0:09–0:12 | with fireballs, shockwaves and radiation. | DIAGRAM | The city skyline at dusk with three things drawn across the sky: an orange fireball, grey shockwave rings and the radiation symbol, labels under each | "FIREBALL · SHOCKWAVE · RADIATION" |
+| 005 | 0:12–0:15 | And while those videos help put our destructive power in perspective, | DIAGRAM | Over the city skyline: a tiny firecracker spark, a bomb blast, and a giant mushroom cloud towering over the whole city | — |
 | 006 | 0:15–0:18 | they're not the best way to grasp what | SCENE | The modern man scratching his head, puzzled, looking at the TV | — |
-| 007 | 0:18–0:21 | a nuclear explosion really does. This isn't about | SYMBOL | The warhead centered with a big red question mark beside it | — |
-| 008 | 0:21–0:24 | comparing stacks of TNT or measuring how bright | DIAGRAM | A tall stack of red TNT sticks with a big red X over it | — |
-| 009 | 0:24–0:27 | a blast is. Nuclear weapons are about | DIAGRAM | A brightness meter with the needle maxed out, crossed out with a red X | — |
+| 007 | 0:18–0:21 | a nuclear explosion really does. This isn't about | SYMBOL | The warhead hanging in the sky above the city skyline, a big red question mark beside it | — |
+| 008 | 0:21–0:24 | comparing stacks of TNT or measuring how bright | DIAGRAM | A huge stack of red TNT sticks piled up next to city buildings, a big red X over it | — |
+| 009 | 0:24–0:27 | a blast is. Nuclear weapons are about | DIAGRAM | A giant brightness meter standing over the city skyline, needle maxed out, crossed out with a red X | — |
 | 010 | 0:27–0:30 | people. They're about you. So let's look at | SCENE | The modern man pointing at himself, a crowd of everyday stick figures behind him | — |
 | 011 | 0:30–0:33 | what would actually happen if a single nuclear weapon went | TEXT CARD | Navy card, small warhead icon | "ONE NUCLEAR WEAPON" |
 | 012 | 0:33–0:36 | off in a major city today. Not a | SYMBOL | The city skyline on a calm sky blue day | — |
-| 013 | 0:36–0:39 | nuclear war, just one explosion. Our story begins | DIAGRAM | Left: many missiles with a red X. Right: one single warhead circled in red, labels under each | "NUCLEAR WAR · ONE EXPLOSION" |
+| 013 | 0:36–0:39 | nuclear war, just one explosion. Our story begins | DIAGRAM | Left: a sky full of missiles over the city, crossed out in red. Right: one single warhead above the city, circled in red, labels under each | "NUCLEAR WAR · ONE EXPLOSION" |
 | 014 | 0:39–0:42 | in the middle of downtown, in a | DIAGRAM | The city map with a red pin dropped right in the middle of downtown | — |
 | 015 | 0:42–0:45 | big, busy city. People are heading to work, cramming for exams, | SCENE | A busy downtown street, stick figures walking to work with briefcases, a student carrying books | — |
 | 016 | 0:45–0:48 | lost in their own thoughts and daily routines. | SCENE | The modern man walking with a coffee cup, daydreaming, a small thought bubble above his head | — |
 | 017 | 0:48–0:51 | Right here, a one-megaton nuclear | TEXT CARD | Navy card, small warhead icon | "1 MEGATON" |
 | 018 | 0:51–0:54 | weapon detonates, and time freezes. | MOOD | Everything frozen in pale light, a tiny brilliant white point of light above the downtown city skyline | — |
-| 019 | 0:54–0:57 | The first phase of the explosion takes less than a second. | DIAGRAM | A stopwatch whose hand has barely moved, label | "LESS THAN 1 SECOND" |
-| 020 | 0:57–1:00 | Within a millisecond, a ball of plasma | SYMBOL | A small glowing ball of white-hot plasma floating above rooftops | — |
-| 021 | 1:00–1:03 | hotter than the sun appears and swells | DIAGRAM | The glowing plasma ball next to the sun, a big red "greater than" sign between them | — |
+| 019 | 0:54–0:57 | The first phase of the explosion takes less than a second. | DIAGRAM | A giant stopwatch floating above the frozen downtown street, its hand has barely moved, label | "LESS THAN 1 SECOND" |
+| 020 | 0:57–1:00 | Within a millisecond, a ball of plasma | SYMBOL | A small glowing ball of white-hot plasma appearing just above the downtown rooftops, people below frozen mid-step | — |
+| 021 | 1:00–1:03 | hotter than the sun appears and swells | DIAGRAM | In the sky over the city: the glowing plasma ball next to the sun, a big red greater-than sign between them | — |
 | 022 | 1:03–1:06 | into a fireball more than two | SCENE | A huge orange fireball swallowing the downtown city skyline | — |
-| 023 | 1:06–1:09 | kilometres wide. Inside this ball, everyone is | DIAGRAM | The fireball with a red arrow across its width, label | "2 KM WIDE" |
+| 023 | 1:06–1:09 | kilometres wide. Inside this ball, everyone is | DIAGRAM | The fireball covering downtown, a red arrow drawn across its width, label | "2 KM WIDE" |
 | 024 | 1:09–1:12 | simply gone. Picture a drop of water | MOOD | Empty orange-glowing street with a single pair of empty shoes left on the ground | — |
-| 025 | 1:12–1:15 | landing on a scorching hot pan. A quick sizzle, and | SYMBOL | A scorching hot frying pan with a drop of water sizzling on it, steam puffs | — |
+| 025 | 1:12–1:15 | landing on a scorching hot pan. A quick sizzle, and | SYMBOL | A drop of water sizzling on a scorching hot frying pan on a kitchen stove, steam puffs | — |
 | 026 | 1:15–1:18 | then nothing is left. Most buildings, cars, | REUSE | REUSE 025 + slow zoom in on the pan | — |
-| 027 | 1:18–1:21 | trees, ugly public sculptures | DIAGRAM | A row of a building, a car, a tree and a silly abstract sculpture, each crumbling into dust particles | — |
+| 027 | 1:18–1:21 | trees, ugly public sculptures | DIAGRAM | A downtown street where a building, a car, a tree and a silly abstract sculpture crumble into dust in the orange glow | — |
 | 028 | 1:21–1:24 | and people all vaporised. | SCENE | Faint dotted outlines where stick figures stood a moment ago, inside an orange glow | — |
 | 029 | 1:24–1:27 | First comes the flash. A tidal wave of light sweeps | SCENE | A giant wave of white-yellow light sweeping over the city skyline | — |
 | 030 | 1:27–1:30 | across the city in an instant. If your face | MOOD | The whole frame washed in blinding white-yellow light, only a faint skyline silhouette visible | — |
@@ -38,39 +38,39 @@
 | 034 | 1:39–1:42 | things on fire as far as 13 kilometres from ground zero. | DIAGRAM | The city map with a big orange ring around ground zero, label | "13 KM" |
 | 035 | 1:42–1:45 | That means everything that can burn inside | SCENE | A neighbourhood where trees, cars and shop awnings start to smoulder with small flames | — |
 | 036 | 1:45–1:48 | an area of about 500 square kilometres | DIAGRAM | The city map with a huge shaded orange circle, label | "500 SQ KM" |
-| 037 | 1:48–1:51 | catches fire. Plastic, wood, clothing, hair | DIAGRAM | A row of icons: a plastic bottle, a wooden chair, a t-shirt, each with a small flame, labels under each | "PLASTIC · WOOD · CLOTHING" |
+| 037 | 1:48–1:51 | catches fire. Plastic, wood, clothing, hair | DIAGRAM | A city sidewalk where a plastic bin, a wooden bench and clothes on a washing line catch fire, labels under each | "PLASTIC · WOOD · CLOTHING" |
 | 038 | 1:51–1:54 | and skin. If you're within reach of | MOOD | Red-orange frame with a small dark stick figure silhouette surrounded by wavy heat lines | — |
 | 039 | 1:54–1:57 | the thermal pulse, one moment you're walking to work | SCENE | The modern man walking to work on a sunny morning, briefcase and coffee in hand | — |
 | 040 | 1:57–2:00 | and the next you're on fire. Now the | SCENE | The modern man with small cartoon flames on his t-shirt sleeve, panicked expression | — |
 | 041 | 2:00–2:03 | second phase begins. It unfolds over a few seconds. | TEXT CARD | Navy card, small stopwatch icon | "PHASE 2" |
 | 042 | 2:03–2:06 | This is when most people first realise something is wrong, | SCENE | People in the street looking up confused, question marks above their heads | — |
-| 043 | 2:06–2:09 | but for hundreds of thousands it's already | DIAGRAM | A big grid of small stick figure icons, most of them greyed out, label | "HUNDREDS OF THOUSANDS" |
-| 044 | 2:09–2:12 | too late. After the flash comes the shockwave. | SYMBOL | A thick grey shockwave ring bursting outward through the air | — |
-| 045 | 2:12–2:15 | The heat and radiation of the fireball have | DIAGRAM | The fireball with orange heat arrows and green radiation arrows pushing into the air around it | — |
-| 046 | 2:15–2:18 | created a bubble of superheated, highly compressed air | DIAGRAM | The fireball inside a see-through bubble packed tightly with tiny air dots | — |
-| 047 | 2:18–2:21 | around it, and that bubble is now bursting outward. | DIAGRAM | The bubble bursting outward with big red arrows in every direction | — |
+| 043 | 2:06–2:09 | but for hundreds of thousands it's already | DIAGRAM | A crowded city square seen from above, hundreds of tiny stick figures, most of them greyed out, label | "HUNDREDS OF THOUSANDS" |
+| 044 | 2:09–2:12 | too late. After the flash comes the shockwave. | SYMBOL | A thick grey shockwave ring bursting outward across the city skyline | — |
+| 045 | 2:12–2:15 | The heat and radiation of the fireball have | DIAGRAM | The fireball above downtown pushing orange heat arrows and green radiation arrows into the air around it | — |
+| 046 | 2:15–2:18 | created a bubble of superheated, highly compressed air | DIAGRAM | The fireball above the city inside a see-through bubble packed tightly with tiny air dots | — |
+| 047 | 2:18–2:21 | around it, and that bubble is now bursting outward. | DIAGRAM | The bubble bursting outward over the city with big red arrows in every direction | — |
 | 048 | 2:21–2:24 | It moves faster than the speed of sound, | SCENE | The shockwave ring overtaking a jet airplane in the sky | — |
-| 049 | 2:24–2:27 | with winds stronger than any hurricane or tornado. | DIAGRAM | Size comparison: a hurricane icon and a tornado icon dwarfed by a giant shockwave wind arrow | — |
+| 049 | 2:24–2:27 | with winds stronger than any hurricane or tornado. | DIAGRAM | Over the city streets: a small hurricane and a small tornado next to a giant shockwave wind arrow sweeping through | — |
 | 050 | 2:27–2:30 | Nothing humans have built can stand up to it. | SCENE | Office towers bending and toppling as the shockwave hits them | — |
 | 051 | 2:30–2:33 | Within about a kilometre of the fireball, most large buildings | DIAGRAM | The city map with a small red ring around ground zero, label | "1 KM" |
 | 052 | 2:33–2:36 | are ground down to their foundations. Only steel-reinforced | SCENE | A flattened downtown where only building foundations remain | — |
-| 053 | 2:36–2:39 | concrete can partly withstand the pressure. | SYMBOL | A half-standing cracked concrete building with steel rebar sticking out, still upright | — |
+| 053 | 2:36–2:39 | concrete can partly withstand the pressure. | SYMBOL | Among the flattened ruins, one cracked concrete building with steel rebar sticking out still stands | — |
 | 054 | 2:39–2:42 | In the nearby parks where retirees were feeding the ducks, | SCENE | A peaceful park, an elderly stick figure couple on a bench feeding ducks | — |
-| 055 | 2:42–2:45 | trees that were scorched black a second | SYMBOL | A blackened, smouldering tree with smoke curling up | — |
+| 055 | 2:42–2:45 | trees that were scorched black a second | SYMBOL | A blackened, smouldering tree in a scorched city park, an empty bench beside it | — |
 | 056 | 2:45–2:48 | earlier snap like toothpicks. If you're outdoors, | SCENE | Blackened trees snapping in half like toothpicks in a strong wind | — |
 | 057 | 2:48–2:51 | you're thrown aside like a speck of dust | SCENE | The modern man blown sideways through the air like a speck of dust, motion lines | — |
-| 058 | 2:51–2:54 | in a tornado. The shockwave weakens as it spreads, | DIAGRAM | Concentric shockwave rings getting thinner and fainter as they spread outward | — |
+| 058 | 2:51–2:54 | in a tornado. The shockwave weakens as it spreads, | DIAGRAM | Over the city: shockwave rings getting thinner and fainter as they spread toward the suburbs | — |
 | 059 | 2:54–2:57 | but around 175 square kilometres of | DIAGRAM | The city map with a wide shaded grey ring, label | "175 SQ KM" |
-| 060 | 2:57–3:00 | homes still fold like houses of cards, | SYMBOL | A house of cards made of playing cards collapsing | — |
+| 060 | 2:57–3:00 | homes still fold like houses of cards, | SYMBOL | A row of suburban houses folding flat like playing cards | — |
 | 061 | 3:00–3:03 | trapping tens of thousands of people who had no | SCENE | Collapsed houses with stick figures trapped under fallen beams, hands reaching out | — |
 | 062 | 3:03–3:06 | time to react. Gas stations explode and | SCENE | A gas station exploding into a ball of fire | — |
 | 063 | 3:06–3:09 | fires spread through the rubble. Over the next | MOOD | A dark grey rubble field with orange fires dotted across it | — |
-| 064 | 3:09–3:12 | few minutes, a mushroom cloud made of the fireball's remains, | SYMBOL | The mushroom cloud rising high into the sky | — |
-| 065 | 3:12–3:15 | dust and ash climbs kilometres into the sky | DIAGRAM | The mushroom cloud with a tall red height arrow beside it, label | "KILOMETRES HIGH" |
+| 064 | 3:09–3:12 | few minutes, a mushroom cloud made of the fireball's remains, | SYMBOL | The mushroom cloud rising over the ruined city skyline | — |
+| 065 | 3:12–3:15 | dust and ash climbs kilometres into the sky | DIAGRAM | The mushroom cloud over the ruined city with a tall red height arrow beside it, label | "KILOMETRES HIGH" |
 | 066 | 3:15–3:18 | and throws a dark shadow over the ruined city. | MOOD | A dark shadow falling over the ruined city skyline beneath the mushroom cloud | — |
-| 067 | 3:18–3:21 | As it rises, it violently sucks in fresh | DIAGRAM | The mushroom cloud with big arrows pulling air inward from both sides | — |
+| 067 | 3:18–3:21 | As it rises, it violently sucks in fresh | DIAGRAM | The mushroom cloud over the ruined city with big arrows pulling air inward from the suburbs on both sides | — |
 | 068 | 3:21–3:24 | air from around the city, knocking down even | REUSE | REUSE 067 + slow zoom in on the inflow arrows | — |
-| 069 | 3:24–3:27 | more buildings and feeding the fires with oxygen. | DIAGRAM | Air arrows feeding flames that grow bigger, label | "OXYGEN" |
+| 069 | 3:24–3:27 | more buildings and feeding the fires with oxygen. | DIAGRAM | Wind arrows blowing into burning ruins, the flames growing bigger, label | "OXYGEN" |
 | 070 | 3:27–3:30 | What happens next depends on the city. If there's enough | DIAGRAM | Two cities side by side: one full of wooden houses, one of concrete blocks, a question mark between them | — |
 | 071 | 3:30–3:33 | fuel, the fires can merge into a firestorm that | SCENE | Many fires merging into one giant swirling firestorm over the ruins | — |
 | 072 | 3:33–3:36 | consumes the rubble, everyone trapped beneath it, and the people | MOOD | A deep red-orange frame with rubble silhouettes engulfed in flames | — |
@@ -79,13 +79,13 @@
 | 075 | 3:42–3:45 | windows to film the mushroom cloud, not realising the | SCENE | The modern man at his apartment window filming the distant mushroom cloud with his phone | — |
 | 076 | 3:45–3:48 | shockwave is still on its way. Seconds later, | DIAGRAM | Side view: the shockwave ring travelling across the landscape toward a distant apartment building, red arrow | — |
 | 077 | 3:48–3:51 | their windows burst into a blizzard of | SCENE | A window shattering into flying shards as the modern man ducks away | — |
-| 078 | 3:51–3:54 | razor-sharp glass. The third phase plays out over the | SYMBOL | Sharp flying glass shards frozen in mid-air | — |
+| 078 | 3:51–3:54 | razor-sharp glass. The third phase plays out over the | SYMBOL | Sharp glass shards bursting into a living room from a broken window, the mushroom cloud visible outside | — |
 | 079 | 3:54–3:57 | following hours and days. We're used to thinking that | TEXT CARD | Navy card, small calendar icon | "PHASE 3" |
 | 080 | 3:57–4:00 | help always arrives, whatever the disaster. This time, | SCENE | An ambulance and a fire truck arriving at an ordinary disaster, rescuers jumping out | — |
 | 081 | 4:00–4:03 | it's different. A nuclear explosion is like | MOOD | Navy background with a small ambulance and a big red X over it | — |
-| 082 | 4:03–4:06 | every natural disaster happening at once. Hundreds of | DIAGRAM | Icons of an earthquake, a hurricane, a wildfire and a flood joined by plus signs | — |
-| 083 | 4:06–4:09 | thousands, maybe millions of people are badly hurt. | DIAGRAM | A big grid of stick figure icons with bandages, label | "MAYBE MILLIONS" |
-| 084 | 4:09–4:12 | Deep cuts, broken bones, | DIAGRAM | Three icons: a bandage, a broken bone, a burn mark, labels under each | "CUTS · BONES · BURNS" |
+| 082 | 4:03–4:06 | every natural disaster happening at once. Hundreds of | DIAGRAM | A ruined city hit by everything at once: an earthquake crack, a hurricane, a wildfire and a flood | — |
+| 083 | 4:06–4:09 | thousands, maybe millions of people are badly hurt. | DIAGRAM | A street full of injured stick figures with bandages sitting among the rubble, label | "MAYBE MILLIONS" |
+| 084 | 4:09–4:12 | Deep cuts, broken bones, | DIAGRAM | Three injured survivors in the rubble: one with a bandaged cut, one with an arm in a splint, one with a scorched sleeve, labels under each | "CUTS · BONES · BURNS" |
 | 085 | 4:12–4:15 | severe burns. Over the next minutes and hours, | REUSE | REUSE 084 + slow zoom in on the burn icon | — |
 | 086 | 4:15–4:18 | thousands more die from those injuries. Countless people are | MOOD | A lone hourglass running out on a dark grey background | — |
 | 087 | 4:18–4:21 | trapped under collapsed buildings, like after an earthquake, | SCENE | A stick figure trapped under a collapsed concrete slab, one arm waving for help | — |
@@ -93,72 +93,72 @@
 | 089 | 4:24–4:27 | the blast, and unable to escape through streets blocked | SCENE | A street blocked by mountains of rubble, a small stick figure stuck in front of it | — |
 | 090 | 4:27–4:30 | by rubble and debris. They're terrified and confused, with no | MOOD | Navy background, a small huddled stick figure with question marks around it | — |
 | 091 | 4:30–4:33 | idea what has happened to them or why. | REUSE | REUSE 090 + slow zoom in on the figure | — |
-| 092 | 4:33–4:36 | Many hospitals have most likely been flattened along | SYMBOL | A collapsed hospital building with a big H sign, crumbled | — |
+| 092 | 4:33–4:36 | Many hospitals have most likely been flattened along | SYMBOL | A collapsed hospital with a big H sign in the ruined city | — |
 | 093 | 4:36–4:39 | with everything else, and most doctors and nurses are | SCENE | A doctor and a nurse stick figure, bandaged and injured, sitting in rubble | — |
 | 094 | 4:39–4:42 | dead or injured, like everyone around them. The survivors who were | REUSE | REUSE 093 + slow zoom out | — |
 | 095 | 4:42–4:45 | lucky enough to be in subway tunnels, or in just | SCENE | People sheltering in a subway tunnel, safe, looking up as dust falls from the ceiling | — |
 | 096 | 4:45–4:48 | the right spot to escape burns and injuries, aren't out | SCENE | A lone unhurt survivor standing among the ruins, relieved but wary | — |
-| 097 | 4:48–4:51 | of danger yet. Depending on the type of weapon, | DIAGRAM | Three icons: the warhead, a location pin, a rain cloud, labels under each | "WEAPON · PLACE · WEATHER" |
+| 097 | 4:48–4:51 | of danger yet. Depending on the type of weapon, | DIAGRAM | Above the ruined city: the warhead, a location pin and a dark rain cloud, labels under each | "WEAPON · PLACE · WEATHER" |
 | 098 | 4:51–4:54 | where it detonates and even the weather, a terrible black rain | REUSE | REUSE 097 + slow zoom in on the rain cloud | — |
 | 099 | 4:54–4:57 | may start to fall, with radioactive ash and | SCENE | Black rain falling over the ruined city | — |
 | 100 | 4:57–5:00 | dust settling over the city, coating everything | SCENE | Greenish radioactive ash settling over streets, cars and people, a small radiation symbol in the sky | — |
 | 101 | 5:00–5:03 | and everyone. Now the silent, invisible | MOOD | A toxic green haze hanging over an empty street | — |
-| 102 | 5:03–5:06 | and cruel threat of radiation | SYMBOL | The radiation symbol, big and centered | — |
-| 103 | 5:06–5:09 | takes over. Every breath carries poison into the lungs | DIAGRAM | An outline of lungs with green particles flowing in on breath arrows | — |
+| 102 | 5:03–5:06 | and cruel threat of radiation | SYMBOL | The radiation symbol glowing in the green haze over the ruined city | — |
+| 103 | 5:06–5:09 | takes over. Every breath carries poison into the lungs | DIAGRAM | A survivor in the ruins breathing in green particles, a see-through outline of the lungs on their chest | — |
 | 104 | 5:09–5:12 | of the survivors. Over the following days, those who | SCENE | Survivors coughing, holding cloths over their mouths | — |
-| 105 | 5:12–5:15 | receive the highest doses of radiation will die. | DIAGRAM | A radiation meter dial with the needle deep in the red zone, label | "HIGHEST DOSE" |
+| 105 | 5:12–5:15 | receive the highest doses of radiation will die. | DIAGRAM | A survivor in the ruins holding a radiation meter, the needle deep in the red zone, label | "HIGHEST DOSE" |
 | 106 | 5:15–5:18 | And there will be no help, not for | MOOD | Navy, an empty road with no vehicles, a lone figure waiting | — |
-| 107 | 5:18–5:21 | hours, maybe not for days. Society can't | DIAGRAM | A clock and calendar pages flipping past, showing time going by | — |
-| 108 | 5:21–5:24 | function when its infrastructure completely breaks down. | DIAGRAM | A chain of icons: a power line, a water pipe, a road, each with a broken link | — |
+| 107 | 5:18–5:21 | hours, maybe not for days. Society can't | DIAGRAM | A survivor sitting alone on rubble as a big clock and calendar pages drift past in the sky | — |
+| 108 | 5:21–5:24 | function when its infrastructure completely breaks down. | DIAGRAM | A ruined street with a fallen power line, a burst water pipe and a cracked road, each marked with a red X | — |
 | 109 | 5:24–5:27 | Roads are blocked, rail tracks are twisted and runways are | SCENE | Twisted railway tracks next to a road blocked by rubble | — |
 | 110 | 5:27–5:30 | covered in rubble. There's no water, no | SCENE | An airport runway covered in rubble, a tipped-over plane | — |
-| 111 | 5:30–5:33 | electricity, no phone network and no | DIAGRAM | Four icons crossed out with red X: a water tap, a light bulb, a phone signal, a shop | — |
+| 111 | 5:30–5:33 | electricity, no phone network and no | DIAGRAM | A dark ruined street: a dry water tap, a dead street light, a phone with no signal and a smashed empty shop, each with a red X | — |
 | 112 | 5:33–5:36 | shops to restock supplies. Rescue teams from | REUSE | REUSE 111 + slow zoom in on the shop | — |
 | 113 | 5:36–5:39 | nearby cities will struggle to reach the disaster zone, | SCENE | Rescue trucks stuck at the edge of a huge rubble wall far outside the city | — |
-| 114 | 5:39–5:42 | and even when they can, radioactive contamination makes it dangerous | DIAGRAM | A rescue truck stopped at the edge of a zone marked with the radiation symbol, a red warning sign | — |
+| 114 | 5:39–5:42 | and even when they can, radioactive contamination makes it dangerous | DIAGRAM | A rescue truck stopped at the edge of the ruined city, in front of a zone marked with the radiation symbol and a red warning sign | — |
 | 115 | 5:42–5:45 | to get close. After a nuclear attack, you're | TEXT CARD | Navy card, small lone figure icon | "YOU'RE ON YOUR OWN" |
 | 116 | 5:45–5:48 | on your own. So, little by little, people climb | MOOD | Navy, the modern man standing alone among the ruins | — |
 | 117 | 5:48–5:51 | out of the rubble on foot, covered in | SCENE | Dusty survivors climbing out of the rubble | — |
 | 118 | 5:51–5:54 | radioactive fallout, carrying whatever little they have left. | SCENE | A line of survivors walking away carrying bundles, greenish dust on their clothes | — |
 | 119 | 5:54–5:57 | They're slow, injured and | REUSE | REUSE 118 + slow pan along the line | — |
 | 120 | 5:57–6:00 | traumatised, and every one of them urgently | SCENE | Close-up of a survivor with a bandaged head and a blank, shocked stare | — |
-| 121 | 6:00–6:03 | needs food, water and medical care. And the harm | DIAGRAM | Icons of bread, a water bottle and a first-aid kit, labels under each | "FOOD · WATER · MEDICAL CARE" |
+| 121 | 6:00–6:03 | needs food, water and medical care. And the harm | DIAGRAM | A survivor in the ruins reaching out with empty hands, thought bubbles showing bread, a water bottle and a first-aid kit, labels under each | "FOOD · WATER · MEDICAL CARE" |
 | 122 | 6:03–6:06 | done by a nuclear weapon doesn't stop once the fires | MOOD | Smoke slowly clearing over grey ruins | — |
-| 123 | 6:06–6:09 | die down and the smoke clears. Hospitals in neighbouring | DIAGRAM | A timeline arrow running past a fire icon and continuing on into the distance | — |
+| 123 | 6:06–6:09 | die down and the smoke clears. Hospitals in neighbouring | DIAGRAM | A long timeline arrow stretching from the smoking ruins far into the distance | — |
 | 124 | 6:09–6:12 | cities aren't equipped for a disaster on this scale, | SCENE | A small hospital in a neighbouring town with a huge line of patients outside | — |
-| 125 | 6:12–6:15 | and they're overwhelmed by tens or hundreds of | DIAGRAM | One hospital bed next to an enormous crowd of patients | — |
+| 125 | 6:12–6:15 | and they're overwhelmed by tens or hundreds of | DIAGRAM | A crowded hospital hallway: one bed and an enormous line of patients waiting | — |
 | 126 | 6:15–6:18 | thousands of patients with severe injuries. In the weeks, | REUSE | REUSE 124 + slow pan along the line of patients | — |
-| 127 | 6:18–6:21 | months and years that follow, many of the survivors | DIAGRAM | A timeline with three marks, labels under each | "WEEKS · MONTHS · YEARS" |
-| 128 | 6:21–6:24 | will die from cancers such as leukaemia. Governments don't want | SYMBOL | A big blood drop with abnormal cells inside, label | "LEUKAEMIA" |
+| 127 | 6:18–6:21 | months and years that follow, many of the survivors | DIAGRAM | A quiet scarred street with a timeline drawn across the sky, labels under each | "WEEKS · MONTHS · YEARS" |
+| 128 | 6:21–6:24 | will die from cancers such as leukaemia. Governments don't want | SYMBOL | A survivor lying in a hospital bed, a big blood drop with abnormal cells floating beside them, label | "LEUKAEMIA" |
 | 129 | 6:24–6:27 | you thinking about any of this, because there | SCENE | A politician at a podium hiding a document marked with the radiation symbol, finger to lips | — |
-| 130 | 6:27–6:30 | is no meaningful humanitarian response to a | DIAGRAM | An aid tent icon with a big red X over it | — |
+| 130 | 6:27–6:30 | is no meaningful humanitarian response to a | DIAGRAM | A lone aid tent in the ruins with a big red X over it | — |
 | 131 | 6:30–6:33 | nuclear explosion. There's no real way to help | MOOD | Navy, a small first-aid kit alone against a vast ruined horizon | — |
 | 132 | 6:33–6:36 | the immediate victims of a nuclear attack. This isn't | REUSE | REUSE 131 + slow zoom out | — |
-| 133 | 6:36–6:39 | a hurricane, a wildfire, an earthquake or a | DIAGRAM | A row of icons: a hurricane, a wildfire, an earthquake crack, a cooling tower | — |
-| 134 | 6:39–6:42 | nuclear accident. It's all of those at the same | DIAGRAM | All four disaster icons joined by plus signs into the mushroom cloud | — |
+| 133 | 6:36–6:39 | a hurricane, a wildfire, an earthquake or a | DIAGRAM | The city skyline with a hurricane, a wildfire, an earthquake crack and a nuclear plant cooling tower lined up above it | — |
+| 134 | 6:39–6:42 | nuclear accident. It's all of those at the same | DIAGRAM | All four disasters merging into the mushroom cloud over the city | — |
 | 135 | 6:42–6:45 | time, only worse. No country on Earth is ready | TEXT CARD | Navy card, small globe icon | "NO COUNTRY IS READY" |
-| 136 | 6:45–6:48 | to handle it. The world has changed in recent years, | DIAGRAM | A timeline of recent years with a tension line rising sharply at the end | — |
+| 136 | 6:45–6:48 | to handle it. The world has changed in recent years, | DIAGRAM | A city street with people reading newspapers, a tension line rising sharply across the sky above them | — |
 | 137 | 6:48–6:51 | with leaders once again openly and publicly threatening | SCENE | Two leaders at podiums angrily pointing at each other | — |
 | 138 | 6:51–6:54 | each other with nuclear weapons. Many experts believe | SCENE | Two leaders each holding up the warhead toward the other | — |
-| 139 | 6:54–6:57 | the risk of a nuclear strike is higher now | DIAGRAM | A risk gauge with the needle pushing into the red zone, label | "RISK" |
-| 140 | 6:57–7:00 | than it has been in decades. Governments tell their citizens | DIAGRAM | A line chart over many decades, rising steeply at the right end | — |
+| 139 | 6:54–6:57 | the risk of a nuclear strike is higher now | DIAGRAM | A giant risk gauge over the city skyline, the needle pushing into the red zone, label | "RISK" |
+| 140 | 6:57–7:00 | than it has been in decades. Governments tell their citizens | DIAGRAM | A line chart drawn across the sky above the city, rising steeply at the right end | — |
 | 141 | 7:00–7:03 | it's good that we have nuclear weapons, but dangerous | SCENE | A politician hugging the warhead, smiling, with a green tick above | — |
 | 142 | 7:03–7:06 | when anyone else gets them. That threatening others | SCENE | The same politician pointing angrily at another country's warhead with a red X above it | — |
-| 143 | 7:06–7:09 | with mass destruction is somehow necessary to | DIAGRAM | Two warheads pointing at each other balanced on a seesaw | — |
+| 143 | 7:06–7:09 | with mass destruction is somehow necessary to | DIAGRAM | Two warheads pointing at each other, balanced on a seesaw above the city | — |
 | 144 | 7:09–7:12 | keep us safe. But does that make you feel safe? | SCENE | The modern man looking up worried at warheads dangling over his head on thin threads | — |
 | 145 | 7:12–7:15 | All it takes is a small group of powerful | SCENE | A small group of suited figures gathered around a big red button | — |
-| 146 | 7:15–7:18 | people going rogue. One small mistake or a | SYMBOL | A big red button with a finger slipping onto it | — |
-| 147 | 7:18–7:21 | simple misunderstanding to unleash a catastrophe on | DIAGRAM | A speech bubble full of garbled squiggles, an arrow, then a missile launching | — |
+| 146 | 7:15–7:18 | people going rogue. One small mistake or a | SYMBOL | A big red button in a dark control room with a finger slipping onto it | — |
+| 147 | 7:18–7:21 | simple misunderstanding to unleash a catastrophe on | DIAGRAM | A speech bubble full of garbled squiggles in a control room, an arrow, then a missile launching | — |
 | 148 | 7:21–7:24 | an unimaginable scale. Blowing things up in videos | MOOD | The Earth seen from space at night, dark, with a faint orange glow | — |
 | 149 | 7:24–7:27 | is fun. Blowing things up in real life, | REUSE | REUSE 002 + slow zoom in on the game screen | — |
 | 150 | 7:27–7:30 | not so much. But there is a solution. | DIAGRAM | Split image: left a cartoon explosion on a TV screen with a green tick, right a real ruined city with a red X | — |
 | 151 | 7:30–7:33 | Getting rid of every nuclear weapon and promising never to | SCENE | Workers dismantling warheads with wrenches and dropping the parts into a recycling bin | — |
 | 152 | 7:33–7:36 | build them again. In 2017, almost two-thirds | TEXT CARD | Navy card, small globe icon | "2017" |
-| 153 | 7:36–7:39 | of the world's countries, backed by hundreds | DIAGRAM | A pie chart with two thirds shaded, label | "2/3 OF COUNTRIES" |
+| 153 | 7:36–7:39 | of the world's countries, backed by hundreds | DIAGRAM | A big globe in a city square with two thirds of it shaded, label | "2/3 OF COUNTRIES" |
 | 154 | 7:39–7:42 | of civil society groups and the international Red | SCENE | A big crowd of people holding up blank signs in support | — |
 | 155 | 7:42–7:45 | Cross and Red Crescent movement, voted for | SCENE | Humanitarian volunteers in white vests with first-aid bags standing together | — |
-| 156 | 7:45–7:48 | a United Nations treaty to ban nuclear weapons. | DIAGRAM | A treaty document with many hands raised to vote, a crossed-out warhead on it | — |
-| 157 | 7:48–7:51 | This isn't about who has nuclear weapons and who doesn't. | DIAGRAM | Two stick figures, one holding the warhead and one empty-handed, the warhead circled in red | — |
-| 158 | 7:51–7:54 | The weapons themselves are the problem. | SYMBOL | The warhead, big and centered, with a thick red circle around it | — |
+| 156 | 7:45–7:48 | a United Nations treaty to ban nuclear weapons. | DIAGRAM | A treaty document held up in a big hall with many hands raised to vote, a crossed-out warhead on it | — |
+| 157 | 7:48–7:51 | This isn't about who has nuclear weapons and who doesn't. | DIAGRAM | Two stick figures on a city street, one holding the warhead and one empty-handed, the warhead circled in red | — |
+| 158 | 7:51–7:54 | The weapons themselves are the problem. | SYMBOL | The warhead looming large over the peaceful city skyline, a thick red circle around it | — |
 | 159 | 7:54–7:57 | They are deeply immoral and a threat to the survival | MOOD | Navy, a small Earth globe with the shadow of the warhead looming over it | — |
 | 160 | 7:57–7:58 | of all of us. | SCENE | A diverse crowd of stick figures holding hands around the Earth, hopeful | — |
